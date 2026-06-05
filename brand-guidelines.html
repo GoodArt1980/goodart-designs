@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Good Art HLYWD — Brand Guidelines</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #000000;
+      --white: #FFFFFF;
+      --off-white: #F2F0ED;
+      --silver: #C0C0C0;
+      --gold: #B8963E;
+      --dark-grey: #111111;
+      --mid-grey: #333333;
+      --light-grey: #888888;
+      --divider: #1E1E1E;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      letter-spacing: 0.02em;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--black);
+      border-bottom: 1px solid var(--divider);
+      padding: 0 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav .wordmark {
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    nav .doc-label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+    }
+
+    /* LAYOUT */
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 120px 60px 120px;
+    }
+
+    /* SECTION */
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    section:last-child { border-bottom: none; }
+
+    .section-label {
+      font-size: 9px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-bottom: 60px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--divider);
+    }
+
+    h1 {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-bottom: 40px;
+    }
+
+    p {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--light-grey);
+      max-width: 560px;
+      line-height: 1.9;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 100px 0 80px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .hero-eyebrow {
+      font-size: 9px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-bottom: 40px;
+    }
+
+    .hero h1 {
+      font-size: 13px;
+      letter-spacing: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hero .sub {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--mid-grey);
+    }
+
+    /* LOGO SECTION */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 40px;
+    }
+
+    .logo-box {
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .logo-box.black-bg { background: var(--black); border: 1px solid var(--divider); }
+    .logo-box.white-bg { background: var(--white); }
+    .logo-box.grey-bg { background: #0A0A0A; border: 1px solid var(--divider); }
+
+    .logo-box img {
+      width: 160px;
+      height: auto;
+      display: block;
+    }
+
+    .logo-box .logo-fallback {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .logo-caption {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      text-align: center;
+    }
+
+    .logo-box.white-bg .logo-caption { color: #999; }
+
+    /* COLOR SECTION */
+    .color-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+      margin-top: 40px;
+    }
+
+    .color-swatch {
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 16px;
+    }
+
+    .swatch-name {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .swatch-hex {
+      font-size: 9px;
+      letter-spacing: 1px;
+      opacity: 0.5;
+    }
+
+    /* TYPOGRAPHY */
+    .type-samples {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .type-row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 40px;
+      align-items: start;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .type-row:last-child { border-bottom: none; }
+
+    .type-meta {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      padding-top: 8px;
+    }
+
+    .type-meta span {
+      display: block;
+      margin-top: 6px;
+      opacity: 0.5;
+    }
+
+    .type-display-1 {
+      font-size: 9px;
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      font-weight: 300;
+      line-height: 2;
+    }
+
+    .type-display-2 {
+      font-size: 11px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+
+    .type-body {
+      font-size: 13px;
+      font-weight: 300;
+      letter-spacing: 0.02em;
+      color: var(--light-grey);
+      line-height: 1.9;
+    }
+
+    .type-caption {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+    }
+
+    /* VOICE */
+    .voice-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 40px;
+    }
+
+    .voice-box {
+      padding: 40px;
+      background: var(--dark-grey);
+    }
+
+    .voice-box .label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--light-grey);
+      margin-bottom: 24px;
+    }
+
+    .voice-example {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .voice-example.wrong {
+      color: #555;
+      text-decoration: line-through;
+    }
+
+    /* DO / DON'T */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 40px;
+    }
+
+    .rules-box {
+      padding: 40px;
+    }
+
+    .rules-box.do { background: #0A0F0A; }
+    .rules-box.dont { background: #0F0A0A; }
+
+    .rules-box .label {
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .rules-box.do .label { color: #4A7A4A; }
+    .rules-box.dont .label { color: #7A4A4A; }
+
+    .rule-item {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--light-grey);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--divider);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .rule-item:last-child { border-bottom: none; }
+
+    .rule-item::before {
+      content: '—';
+      color: var(--mid-grey);
+      flex-shrink: 0;
+    }
+
+    /* PHOTOGRAPHY */
+    .photo-principles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 40px;
+    }
+
+    .photo-principle {
+      padding: 40px;
+      background: var(--dark-grey);
+    }
+
+    .photo-principle .num {
+      font-size: 9px;
+      letter-spacing: 4px;
+      color: var(--mid-grey);
+      margin-bottom: 16px;
+    }
+
+    .photo-principle h3 {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .photo-principle p {
+      font-size: 12px;
+      color: var(--light-grey);
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 60px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer p {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--mid-grey);
+      max-width: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <span class="wordmark">Good Art HLYWD</span>
+    <span class="doc-label">Brand Guidelines — 2024</span>
+  </nav>
+
+  <div class="page">
+
+    <!-- HERO -->
+    <div class="hero">
+      <p class="hero-eyebrow">Brand Identity System</p>
+      <h1>Good Art HLYWD</h1>
+      <p class="sub">Handcrafted in Los Angeles &nbsp;·&nbsp; Est. 1990 &nbsp;·&nbsp; Sterling Silver · Gold · Brass</p>
+    </div>
+
+    <!-- LOGO -->
+    <section>
+      <div class="section-label">01 — Logo</div>
+      <h1>The Mark</h1>
+      <h2>Primary lockup and usage</h2>
+      <p>The Good Art HLYWD wordmark is the primary brand identifier. It must always appear with adequate clear space and never be stretched, recolored, or placed on competing backgrounds.</p>
+
+      <div class="logo-grid">
+        <div class="logo-box black-bg">
+          <img src="https://drive.google.com/uc?id=1PCYT73zG5FDCb0Z1FzTmEkahxMtxpIRB" alt="Good Art HLYWD" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="logo-fallback" style="display:none;color:#fff;">GOOD ART HLYWD</span>
+          <span class="logo-caption">White — on dark</span>
+        </div>
+        <div class="logo-box white-bg">
+          <img src="https://drive.google.com/uc?id=1jcOVm-8G8QRwRSatRbbmt8K-yOk1_wOr" alt="Good Art HLYWD" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="logo-fallback" style="display:none;color:#000;">GOOD ART HLYWD</span>
+          <span class="logo-caption">Black — on light</span>
+        </div>
+        <div class="logo-box grey-bg">
+          <img src="https://drive.google.com/uc?id=1WeZqdjv-nTVwFceQDu-3urKElJlGwWb9" alt="Good Art HLYWD" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="logo-fallback" style="display:none;color:#fff;">GOOD ART HLYWD</span>
+          <span class="logo-caption">Primary — standard use</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLOR -->
+    <section>
+      <div class="section-label">02 — Color</div>
+      <h1>Palette</h1>
+      <h2>Primary and secondary colors</h2>
+      <p>The palette is built around absence and material. Black is the foundation. Silver and gold reference the metals we work with. Nothing decorative — every color earns its place.</p>
+
+      <div class="color-grid">
+        <div class="color-swatch" style="background:#000000; border: 1px solid #1E1E1E;">
+          <span class="swatch-name" style="color:#888;">Foundry Black</span>
+          <span class="swatch-hex" style="color:#555;">#000000</span>
+        </div>
+        <div class="color-swatch" style="background:#111111;">
+          <span class="swatch-name" style="color:#888;">Studio Black</span>
+          <span class="swatch-hex" style="color:#555;">#111111</span>
+        </div>
+        <div class="color-swatch" style="background:#FFFFFF;">
+          <span class="swatch-name" style="color:#999;">Clean White</span>
+          <span class="swatch-hex" style="color:#bbb;">#FFFFFF</span>
+        </div>
+        <div class="color-swatch" style="background:#C0C0C0;">
+          <span class="swatch-name" style="color:#333;">Sterling</span>
+          <span class="swatch-hex" style="color:#666;">#C0C0C0</span>
+        </div>
+        <div class="color-swatch" style="background:#B8963E;">
+          <span class="swatch-name" style="color:#333;">18K Gold</span>
+          <span class="swatch-hex" style="color:#666;">#B8963E</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section>
+      <div class="section-label">03 — Typography</div>
+      <h1>Type System</h1>
+      <h2>Helvetica Neue — the only typeface</h2>
+      <p>One typeface. No exceptions. Helvetica Neue in Light and Regular weights only. All caps for display. Mixed case for body. The system is a constraint, not a limitation — it forces precision.</p>
+
+      <div class="type-samples">
+        <div class="type-row">
+          <div class="type-meta">
+            Display<span>9px / tracking 8px / uppercase / light</span>
+          </div>
+          <div class="type-display-1">Good Art Hollywood<br>Handcrafted Sterling Silver</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            Heading<span>11px / tracking 5px / uppercase / regular</span>
+          </div>
+          <div class="type-display-2">New Collection — 2024</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            Body<span>13px / tracking 0.02em / mixed case / light</span>
+          </div>
+          <div class="type-body">Each piece is cast by hand in our Los Angeles foundry. Sterling silver, 18k gold, and brass — worked by the same hands since 1990.</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            Caption<span>9px / tracking 4px / uppercase / light</span>
+          </div>
+          <div class="type-caption">Model 28 · Sterling Silver · Los Angeles, CA</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOICE -->
+    <section>
+      <div class="section-label">04 — Voice</div>
+      <h1>Brand Voice</h1>
+      <h2>Precise. Direct. No excess.</h2>
+      <p>Good Art speaks the way it builds — with purpose and without waste. Every word must earn its place. No superlatives. No marketing language. No softening.</p>
+
+      <div class="voice-grid">
+        <div class="voice-box">
+          <div class="label">Write this</div>
+          <p class="voice-example">"Cast by hand in Los Angeles. Sterling silver. No shortcuts."</p>
+          <p class="voice-example">"Worn every day for thirty years. That's the point."</p>
+          <p class="voice-example">"One foundry. One city. Since 1990."</p>
+        </div>
+        <div class="voice-box">
+          <div class="label">Not this</div>
+          <p class="voice-example wrong">"Discover our luxurious collection of premium handcrafted jewelry."</p>
+          <p class="voice-example wrong">"Experience the artisan difference with Good Art HLYWD!"</p>
+          <p class="voice-example wrong">"Shop our stunning range of fine jewelry pieces today."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOGRAPHY -->
+    <section>
+      <div class="section-label">05 — Photography</div>
+      <h1>Image Style</h1>
+      <h2>Dark. Close. Real.</h2>
+      <p>Photography shows the work, not the lifestyle. Macro detail over wide context. Worn jewelry over display jewelry. Dark backgrounds that let the metal speak.</p>
+
+      <div class="photo-principles">
+        <div class="photo-principle">
+          <div class="num">01</div>
+          <h3>Dark Backgrounds</h3>
+          <p>Near-black or deep grey. The metal is the subject. Nothing competes.</p>
+        </div>
+        <div class="photo-principle">
+          <div class="num">02</div>
+          <h3>Macro Detail</h3>
+          <p>Close enough to see the cast marks, the texture, the work. The imperfection is the craft.</p>
+        </div>
+        <div class="photo-principle">
+          <div class="num">03</div>
+          <h3>Worn, Not Staged</h3>
+          <p>On a wrist, around a neck, in real light. Jewelry is made to be worn — show it that way.</p>
+        </div>
+        <div class="photo-principle">
+          <div class="num">04</div>
+          <h3>No Lifestyle Filler</h3>
+          <p>No beach shots, no aspirational backdrops. The piece is the story.</p>
+        </div>
+        <div class="photo-principle">
+          <div class="num">05</div>
+          <h3>Natural Light or Controlled Studio</h3>
+          <p>No harsh flash. Silver and gold have their own light — find it, don't force it.</p>
+        </div>
+        <div class="photo-principle">
+          <div class="num">06</div>
+          <h3>Authentic Subjects</h3>
+          <p>Real people, real wear. Good Art clients are not models — they're artists, builders, collectors.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DO / DON'T -->
+    <section>
+      <div class="section-label">06 — Rules</div>
+      <h1>Do's and Don'ts</h1>
+      <h2>Non-negotiable brand standards</h2>
+
+      <div class="rules-grid">
+        <div class="rules-box do">
+          <div class="label">Do</div>
+          <div class="rule-item">Use the wordmark at its intended proportions only</div>
+          <div class="rule-item">Always provide clear space equal to the cap height on all sides</div>
+          <div class="rule-item">Use Helvetica Neue Light or Regular exclusively</div>
+          <div class="rule-item">Keep backgrounds black, near-black, or white</div>
+          <div class="rule-item">Let the product photography speak — minimal copy</div>
+          <div class="rule-item">Credit the LA foundry whenever describing production</div>
+          <div class="rule-item">Use "Good Art HLYWD" — not "Good Art Hollywood" in display contexts</div>
+        </div>
+        <div class="rules-box dont">
+          <div class="label">Don't</div>
+          <div class="rule-item">Stretch, rotate, or alter the wordmark in any way</div>
+          <div class="rule-item">Place the logo on busy or colorful backgrounds</div>
+          <div class="rule-item">Use any typeface other than Helvetica Neue</div>
+          <div class="rule-item">Use decorative colors — no brand color outside the defined palette</div>
+          <div class="rule-item">Use exclamation marks or promotional language in copy</div>
+          <div class="rule-item">Show product on white seamless or stock-photo backgrounds</div>
+          <div class="rule-item">Abbreviate to "GA" or "GAH" in any customer-facing context</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Good Art HLYWD &nbsp;·&nbsp; Los Angeles, CA &nbsp;·&nbsp; Est. 1990</p>
+      <p>Internal use only &nbsp;·&nbsp; Brand Guidelines v1.0</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
